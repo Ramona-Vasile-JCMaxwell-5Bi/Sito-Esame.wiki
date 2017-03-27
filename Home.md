@@ -1,3 +1,2 @@
-`_**### Welcome to the Sito-Esame wiki!**_`
-`***`
+Welcome to the Sito-Esame wiki!
 
